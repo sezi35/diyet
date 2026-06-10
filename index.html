@@ -1,0 +1,334 @@
+HTML
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitTat | Diyet Yemek ve Atıştırmalıklar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>FitTat 🥗</h1>
+        <p>Sağlıklı, Lezzetli ve Pratik Diyet Tarifleri</p>
+    </header>
+
+    <nav class="tabs">
+        <button class="tab-button active" onclick="openTab('yemekler')">Diyet Yemekler</button>
+        <button class="tab-button" onclick="openTab('atistirmaliklar')">Diyet Atıştırmalıklar</button>
+        <button class="tab-button" onclick="openTab('icecekler')">Diyet İçecekler</button>
+        <button class="tab-button" onclick="openTab('tatlilar')">Diyet Tatlılar</button>
+    </nav>
+
+    <section id="yemekler" class="tab-content active">
+        <h2>Diyet Yemek Tarifleri</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>Kinoalı Tavuk Salatası</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> 150g ızgara tavuk, 3 y.k. haşlanmış kinoa, göbek marul, limon.<br><strong>Yapılışı:</strong> Kinoayı haşlayın. Tavuğu yağsız tavada ızgara yapın ve dilimleyin. Yeşilliklerle karıştırıp zeytinyağı ve limon sosunu ekleyin.
+                    <a href="https://www.youtube.com/results?search_query=Kinoalı+Tavuk+Salatası+Tarifi" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>320 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Fırında Somon</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> 1 dilim somon, yarım limon, karabiber, kuşkonmaz.<br><strong>Yapılışı:</strong> Somonu fırın kağıdına alın. Üzerine limon dilimleri ve karabiber ekleyin. 180 derece fırında 20 dk pişirin.
+                    <a href="https://www.youtube.com/results?search_query=Fırında+Somon+Tarifi" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>410 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Kabak Spagetti</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> 2 adet kabak, 2 domates, sarımsak, 1 y.k. zeytinyağı.<br><strong>Yapılışı:</strong> Kabakları spagetti soyucu ile şeritler halinde kesin. Tavada soteleyin. Üzerine domates sosu ekleyin.
+                    <a href="https://www.youtube.com/results?search_query=Diyet+Kabak+Spagetti+Tarifi" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>150 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Zeytinyağlı Enginar</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> 2 adet enginar, yarım soğan, 1 havuç, bezelye, limon.<br><strong>Yapılışı:</strong> Soğanı kavurun, havuç ve bezelyeyi ekleyin. Enginarların üzerine bu harcı koyup az su ve limonla pişirin.
+                    <a href="https://www.youtube.com/results?search_query=Zeytinyağlı+Enginar+Tarifi" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>180 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Fırında Sebzeli Tavuk</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> 200g tavuk göğsü, biber, kabak, baharatlar.<br><strong>Yapılışı:</strong> Malzemeleri kuşbaşı doğrayın. Kekik, pul biber ve az yağ ile harmanlayıp 190 derece fırında 25 dk pişirin.
+                    <a href="https://www.youtube.com/results?search_query=Fırında+Sebzeli+Diyet+Tavuk" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>280 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Fit Mercimek Çorbası</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> 1 çay bardağı kırmızı mercimek, 1 soğan, 1 havuç.<br><strong>Yapılışı:</strong> Unsuz olarak malzemeleri kavurup suyunu ekleyin. Kaynadıktan sonra blenderdan geçirin.
+                    <a href="https://www.youtube.com/results?search_query=Unsuz+Fit+Mercimek+Çorbası" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>190 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Karabuğday Pilavı</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> 1 çay bardağı karabuğday, 1 soğan, 1 domates.<br><strong>Yapılışı:</strong> Soğanı kavurun, domatesi ekleyin. Yıkanmış karabuğdayı ilave edip üzerini geçecek kadar sıcak su ile pişirin.
+                    <a href="https://www.youtube.com/results?search_query=Diyet+Karabuğday+Pilavı+Tarifi" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>210 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Izgara Köfte & Salata</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> 150g yağsız kıyma, soğan rendesi, baharat.<br><strong>Yapılışı:</strong> Kıyma ve baharatları yoğurup köfteler yapın. Yağsız tavada pişirin. Yanında salata ile servis edin.
+                    <a href="https://www.youtube.com/results?search_query=Diyet+Izgara+Köfte+Tarifi" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>350 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Mantar Sote</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> 400g mantar, 1 soğan, 2 biber, 1 domates.<br><strong>Yapılışı:</strong> Mantarları doğrayın. Suyunu salıp çekene kadar kavurun. Sebzeleri sırasıyla ekleyip pişirin.
+                    <a href="https://www.youtube.com/results?search_query=Diyet+Mantar+Sote+Tarifi" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>120 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Ton Balıklı Salata</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> 1 kutu light ton balığı, kıvırcık, mısır, salatalık.<br><strong>Yapılışı:</strong> Yeşillikleri doğrayın. Üzerine ton balığını ekleyin. Limon ve sirke ile tatlandırın.
+                    <a href="https://www.youtube.com/results?search_query=Diyet+Ton+Balıklı+Salata" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>250 kcal</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="atistirmaliklar" class="tab-content">
+        <h2>Masum Atıştırmalıklar</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>Fırınlanmış Nohut</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> 1 bardak haşlanmış nohut, baharat, zeytinyağı.<br><strong>Yapılışı:</strong> Nohutları kurulayın. Baharat ve yağla harmanlayıp 180 derece fırında çıtırlaşana kadar pişirin.
+                    <a href="https://www.youtube.com/results?search_query=Fırında+Çıtır+Nohut+Tarifi" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>150 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Fıstık Ezmeli Elma</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> 1 elma, 1 t.k. şekersiz fıstık ezmesi.<br><strong>Yapılışı:</strong> Elmayı yuvarlak dilimleyin. Üzerine fıstık ezmesini sürün. İsteğe göre tarçın serpin.
+                    <a href="https://www.youtube.com/results?search_query=Fıstık+Ezmeli+Elma+Atıştırmalık" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>180 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Salatalık & Humus</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> 2 salatalık, 2 y.k. humus.<br><strong>Yapılışı:</strong> Salatalıkları çubuk şeklinde kesin. Humusa batırarak tüketin.
+                    <a href="https://www.youtube.com/results?search_query=Salatalık+ve+Humus+Atıştırmalık" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>120 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Yulaflı Enerji Topları</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> 1 çay bardağı yulaf, 5 hurma, 1 y.k. kakao.<br><strong>Yapılışı:</strong> Hurmaları püre yapın. Yulaf ve kakao ile yoğurun. Toplar yapıp dolapta dinlendirin.
+                    <a href="https://www.youtube.com/results?search_query=Yulaflı+Şekersiz+Enerji+Topları" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>80 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Kabak Cipsi</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> 1 kabak, baharat, zeytinyağı.<br><strong>Yapılışı:</strong> Kabağı ince halkalar halinde kesin. Yağlı kağıtta 200 derece fırında kuruyana kadar pişirin.
+                    <a href="https://www.youtube.com/results?search_query=Fırında+Diyet+Kabak+Cipsi" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>60 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Yoğurtlu Orman Meyveleri</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> 3 y.k. süzme yoğurt, yaban mersini.<br><strong>Yapılışı:</strong> Yoğurdu kaseye alın, taze veya dondurulmuş meyvelerle süsleyin.
+                    <a href="https://www.youtube.com/results?search_query=Meyveli+Süzme+Yoğurt+Kasesi" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>110 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Bademli Hurma</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> 3 hurma, 6 çiğ badem.<br><strong>Yapılışı:</strong> Hurmaların çekirdeklerini çıkarın. İçlerine ikişer badem yerleştirin.
+                    <a href="https://www.youtube.com/results?search_query=Bademli+Hurma+Atıştırmalık" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>140 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Tam Buğday Kraker & Peynir</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> 2 tam buğday wasa, 1 dilim beyaz peynir.<br><strong>Yapılışı:</strong> Krakerlerin üzerine az yağlı beyaz peyniri sürün.
+                    <a href="https://www.youtube.com/results?search_query=Wasa+ile+Ara+Öğün" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>130 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Cevizli Kuru Kayısı</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> 4 gün kurusu kayısı, 2 tam ceviz.<br><strong>Yapılışı:</strong> Kayısıları hafifçe açıp içlerine yarımşar ceviz yerleştirin.
+                    <a href="https://www.youtube.com/results?search_query=Cevizli+Kuru+Kayısı+Ara+Öğün" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>150 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Süzme Yoğurt & Dereotu</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> 3 y.k. süzme yoğurt, dereotu, 1 tam ceviz.<br><strong>Yapılışı:</strong> Süzme yoğurdu dereotu ve ufalanmış cevizle karıştırın.
+                    <a href="https://www.youtube.com/results?search_query=Dereotlu+Süzme+Yoğurt+Meze" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>130 kcal</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="icecekler" class="tab-content">
+        <h2>Ferahlatıcı Diyet İçecekler</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>Yeşil Detoks Smoothie</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> Ispanak, yeşil elma, limon suyu, su.<br><strong>Yapılışı:</strong> Tüm malzemeleri blenderdan geçirin. Sabah aç karnına için.
+                    <a href="https://www.youtube.com/results?search_query=Yeşil+Detoks+Smoothie+Tarifi" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>80 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Ödem Attırıcı Çay</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> Kiraz sapı, mısır püskülü, yeşil çay.<br><strong>Yapılışı:</strong> Sıcak suda 10 dakika demleyin. Süzdükten sonra tüketin.
+                    <a href="https://www.youtube.com/results?search_query=Ödem+Attırıcı+Çay+Tarifi" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>5 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Şekersiz Limonata</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> 2 limon, taze nane, su.<br><strong>Yapılışı:</strong> Limonların suyunu sıkın. Naneyi ezerek aromalarını çıkarın, su ekleyin.
+                    <a href="https://www.youtube.com/results?search_query=Şekersiz+Limonata+Tarifi" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>25 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Zencefilli Limonlu Su</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> Su, taze zencefil, yarım limon.<br><strong>Yapılışı:</strong> Kaynamış suya zencefil ve limonu atın. Gün boyu için.
+                    <a href="https://www.youtube.com/results?search_query=Zencefilli+Limonlu+Su+Detoksu" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>15 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Kefir Smoothie</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> Sade kefir, yarım muz, keten tohumu.<br><strong>Yapılışı:</strong> Kefir, muz ve keten tohumunu blenderdan geçirin.
+                    <a href="https://www.youtube.com/results?search_query=Muzlu+Kefir+Smoothie" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>150 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Soğuk Hibiskus Çayı</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> Hibiskus, çubuk tarçın, su.<br><strong>Yapılışı:</strong> 10 dk demleyip soğutun. İçine buz ekleyin.
+                    <a href="https://www.youtube.com/results?search_query=Soğuk+Hibiskus+Çayı+Yapımı" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>10 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Maydanoz & Limon Suyu</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> Maydanoz, limon, su.<br><strong>Yapılışı:</strong> Tümünü blenderdan geçirin. Sabahları uygulayın.
+                    <a href="https://www.youtube.com/results?search_query=Maydanoz+Limon+Kürü+Tarifi" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>40 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Tarçınlı Ilık Süt</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> Az yağlı süt, toz tarçın.<br><strong>Yapılışı:</strong> Sütü ılıtıp tarçını ekleyin. Gece uyumadan önce idealdir.
+                    <a href="https://www.youtube.com/results?search_query=Tarçınlı+Süt+Zayıflatır+mı" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>110 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Chia Tohumlu Su</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> Chia tohumu, su, limon.<br><strong>Yapılışı:</strong> Chia tohumunu suya ekleyin, jelleşmesini bekleyip için.
+                    <a href="https://www.youtube.com/results?search_query=Chia+Tohumlu+Su+Tarifi" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>60 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Salatalık Detoks Suyu</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> Su, salatalık, nane.<br><strong>Yapılışı:</strong> Salatalığı dilimleyip suya atın, geceden dolapta bekletin.
+                    <a href="https://www.youtube.com/results?search_query=Salatalık+Naneli+Detoks+Suyu" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>10 kcal</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="tatlilar" class="tab-content">
+        <h2>Şekersiz Diyet Tatlılar</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>Kakaolu Chia Pudingi</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> Süt, chia tohumu, kakao, bal.<br><strong>Yapılışı:</strong> Karıştırıp dolapta en az 2 saat bekletin.
+                    <a href="https://www.youtube.com/results?search_query=Kakaolu+Chia+Pudingi+Tarifi" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>210 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Şekersiz Yulaf Kurabiyesi</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> 1 muz, yulaf ezmesi, tarçın.<br><strong>Yapılışı:</strong> Ezip karıştırın, fırında 15 dk pişirin.
+                    <a href="https://www.youtube.com/results?search_query=Şekersiz+Yulaf+Kurabiyesi+Tarifi" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>160 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Fırında Tarçınlı Elma</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> Elma, tarçın, ceviz.<br><strong>Yapılışı:</strong> Dilimleyip tarçınlayın, fırında pişirin.
+                    <a href="https://www.youtube.com/results?search_query=Fırında+Tarçınlı+Elma+Tatlısı" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>110 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Muzlu Dondurma</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> Dondurulmuş muz, kakao, süt.<br><strong>Yapılışı:</strong> Robotton geçirip krema kıvamına getirin.
+                    <a href="https://www.youtube.com/results?search_query=2+Malzemeli+Muzlu+Dondurma" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>150 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Avokadolu Puding</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> Olgun avokado, muz, kakao.<br><strong>Yapılışı:</strong> Tümünü blenderdan geçirin, soğutup servis yapın.
+                    <a href="https://www.youtube.com/results?search_query=Sağlıklı+Avokadolu+Puding" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>240 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Fit Sütlaç</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> Süt, yulaf, bal.<br><strong>Yapılışı:</strong> Yulafı sütle pişirin, ılıyınca bal ekleyin.
+                    <a href="https://www.youtube.com/results?search_query=Yulaflı+Fit+Sütlaç+Tarifi" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>220 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Hurma Dolgulu Ceviz</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> Hurma, ceviz, bitter çikolata.<br><strong>Yapılışı:</strong> Hurmaya ceviz koyup erimiş çikolataya batırın.
+                    <a href="https://www.youtube.com/results?search_query=Çikolatalı+Hurma+Dolması" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>190 kcal</span>
+            </div>
+            <div class="card">
+                <h3>İncir Uyutması</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> Ilık süt, kuru incir.<br><strong>Yapılışı:</strong> İncirleri sütle blenderdan geçirin, yoğurt gibi mayalayın.
+                    <a href="https://www.youtube.com/results?search_query=Şekersiz+İncir+Uyutması+Tarifi" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>200 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Yaban Mersinli Fit Cheesecake</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> Yulaf, bal, süzme yoğurt, labne, meyve püresi.<br><strong>Yapılışı:</strong> Bardağa yulafı basın, yoğurtlu karışımı döküp üstüne püre ekleyin.
+                    <a href="https://www.youtube.com/results?search_query=Bardakta+Fit+Cheesecake" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>250 kcal</span>
+            </div>
+            <div class="card">
+                <h3>Şekersiz Raw Brownie</h3>
+                <details><summary>Tarifi Göster</summary>
+                    <div class="recipe-details"><strong>Malzemeler:</strong> Ceviz, hurma, kakao.<br><strong>Yapılışı:</strong> Robotton çekin, kalıba basıp dondurun.
+                    <a href="https://www.youtube.com/results?search_query=Pişmeyen+Şekersiz+Raw+Brownie" target="_blank" class="yt-link">▶ YouTube'da İzle</a></div>
+                </details><span>280 kcal</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 FitTat Tarifi Sitesi. Sağlıklı Günler!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
